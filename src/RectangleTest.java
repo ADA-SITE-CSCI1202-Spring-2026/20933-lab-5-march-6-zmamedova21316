@@ -22,4 +22,3 @@ public class RectangleTest {
             return width == rect.width && height == rect.height;
         }
     }
-
