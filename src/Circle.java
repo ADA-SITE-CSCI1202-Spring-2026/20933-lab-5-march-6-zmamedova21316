@@ -11,3 +11,4 @@ public class Circle implements Movable {
     public void moveLeft() { center.x--; }
     public void moveRight() { center.x++; }
 }
+
