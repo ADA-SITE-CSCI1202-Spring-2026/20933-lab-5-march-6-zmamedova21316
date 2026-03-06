@@ -10,4 +10,3 @@ public class Point implements Movable {
     public void moveLeft() { x--; }
     public void moveRight() { x++; }
 }
-
